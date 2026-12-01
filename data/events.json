@@ -1,57 +1,7 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-11-30",
-      "dateLabel": "November 30, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=11&year=2026&day=30&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Wellness Connection",
-      "category": "Learning",
-      "date": "2026-11-30",
-      "dateLabel": "November 30, 2026",
-      "time": "4:00 PM – 5:00 PM",
-      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join Jeffrey from Inclure, a program developed by the Harris Project & WJCS that brings teens together for fun, supportive, and wellness-centered programming.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17682455",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Common Council Work Session",
-      "category": "Civic",
-      "date": "2026-11-30",
-      "dateLabel": "November 30, 2026",
-      "time": "6:30 PM – 7:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Common Council Work Session is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4269&month=11&year=2026&day=30&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Common Council Work Session aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Finding the Best College Fit",
-      "category": "Workshop",
-      "date": "2026-11-30",
-      "dateLabel": "November 30, 2026",
-      "time": "6:30 PM – 7:30 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "There are over 2,000 four-year colleges in the United States for students to consider.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17325032",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
     {
       "title": "Santa's Mailbox",
       "category": "Community",
@@ -363,7 +313,7 @@
       "dateLabel": "December 8, 2026",
       "time": "2:00 PM – 3:00 PM",
       "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "We will be hosting the following program in partnership with The College of Westchester What is YOUR personal brand saying about you?",
+      "summary": "Participants will explore what a personal brand is, and how their experience, organizational skills, communication skills, dependability, ability to be a team…",
       "url": "https://calendar.whiteplainslibrary.org/event/17939920",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
@@ -779,6 +729,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Know Your Rights Virtual Workshop",
+      "category": "Workshop",
+      "date": "2026-12-16",
+      "dateLabel": "December 16, 2026",
+      "time": "6:00 PM – 7:30 PM",
+      "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "This workshop presented by Ardsley HEART will provide a clear overview of immigration policies and what they mean for individuals and families.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18058518",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Learn to knit - Registration Required",
       "category": "Workshop",
       "date": "2026-12-16",
@@ -1023,18 +985,6 @@
       "url": "https://parksevents.westchestercountyny.gov/event/slam-dunk-showcase-x-9th-crusader-classic-3",
       "ctaLabel": "Open county parks page",
       "source": "Westchester County Parks"
-    },
-    {
-      "title": "Clean Energy Workforce Opportunity",
-      "category": "Workshop",
-      "date": "2027-01-12",
-      "dateLabel": "January 12, 2027",
-      "time": "2:00 PM – 3:00 PM",
-      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Sustainable Westchester , in partnership with Healthy Home Academy , is offering a FREE 5-week Clean Energy Workforce Training program.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17128789",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
     },
     {
       "title": "Fresh, Flavorful Middle Eastern Fattoush",
@@ -1468,14 +1418,14 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
-      "title": "Earring Making Workshop",
+      "title": "CUNY Information Session",
       "category": "Workshop",
-      "date": "2027-02-19",
-      "dateLabel": "February 19, 2027",
-      "time": "2:00 PM – 4:00 PM",
-      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Joan Lloyd donates hundreds of pairs of beaded earrings every year to women's shelters.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17781406",
+      "date": "2027-02-22",
+      "dateLabel": "February 22, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Interested in learning more about applying to and attending one of the City University of New York (CUNY) schools?",
+      "url": "https://calendar.whiteplainslibrary.org/event/18040724",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -1604,6 +1554,30 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Hand Sewing Basics: No Machine Required!",
+      "category": "Workshop",
+      "date": "2027-03-21",
+      "dateLabel": "March 21, 2027",
+      "time": "2:00 PM – 4:00 PM",
+      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Discover the art and joy of hand sewing!",
+      "url": "https://calendar.whiteplainslibrary.org/event/17939799",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Clean Energy Workforce Opportunity",
+      "category": "Workshop",
+      "date": "2027-03-22",
+      "dateLabel": "March 22, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Sustainable Westchester , in partnership with Healthy Home Academy , is offering a FREE 5-week Clean Energy Workforce Training program.",
+      "url": "https://calendar.whiteplainslibrary.org/event/17128789",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Miller House Open House",
       "category": "Parks & Recreation",
       "date": "2027-03-27",
@@ -1676,6 +1650,45 @@
       "location": "White Plains, White Plains, NY",
       "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
       "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4364&month=4&year=2027&day=20&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Conservation Board Meeting",
+      "category": "Civic",
+      "date": "2027-05-17",
+      "dateLabel": "May 17, 2027",
+      "time": "7:30 PM",
+      "location": "White Plains, White Plains, NY",
+      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4153&month=5&year=2027&day=17&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Transportation Commission Meeting",
+      "category": "Civic",
+      "date": "2027-05-18",
+      "dateLabel": "May 18, 2027",
+      "time": "9:15 AM – 10:15 AM",
+      "location": "City Hall Common Council Chambers, White Plains, NY",
+      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3668&month=5&year=2027&day=18&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Planning Board Meeting",
+      "category": "Civic",
+      "date": "2027-05-18",
+      "dateLabel": "May 18, 2027",
+      "time": "7:00 PM",
+      "location": "White Plains, White Plains, NY",
+      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4365&month=5&year=2027&day=18&calType=0",
       "ctaLabel": "Open city page",
       "source": "City of White Plains",
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
