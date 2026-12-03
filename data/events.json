@@ -1,83 +1,7 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-01",
-      "dateLabel": "December 1, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=1&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "City Lights, Bright Holiday Lights - Tree Lighting",
-      "category": "Parks & Recreation",
-      "date": "2026-12-01",
-      "dateLabel": "December 1, 2026",
-      "time": "5:30 PM",
-      "location": "Renaissance Plaza Park, White Plains, NY",
-      "summary": "City Lights, Bright Holiday Lights - Tree Lighting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4579&month=12&year=2026&day=1&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "City Lights, Bright Holiday Lights - Tree Lighting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-02",
-      "dateLabel": "December 2, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=2&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Westchester Breathes",
-      "category": "Learning",
-      "date": "2026-12-02",
-      "dateLabel": "December 2, 2026",
-      "time": "1:00 PM – 2:00 PM",
-      "location": "White Plains Public Library, Galaxy Hall, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Participate in a program of gentle movement, breathing and relaxation exercises shown to reduce the experience of stress and have a positive impact on health…",
-      "url": "https://calendar.whiteplainslibrary.org/event/17589095",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Virtual Poetry Open Mic",
-      "category": "Learning",
-      "date": "2026-12-02",
-      "dateLabel": "December 2, 2026",
-      "time": "7:00 PM – 9:00 PM",
-      "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join Zork and Tim for our monthly virtual Poetry Open Mic!",
-      "url": "https://calendar.whiteplainslibrary.org/event/16563573",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Zoning Board of Appeals",
-      "category": "Civic",
-      "date": "2026-12-02",
-      "dateLabel": "December 2, 2026",
-      "time": "7:00 PM – 9:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Zoning Board of Appeals is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4240&month=12&year=2026&day=2&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Zoning Board of Appeals aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
     {
       "title": "Santa's Mailbox",
       "category": "Community",
@@ -630,6 +554,19 @@
       "summary_es": "Skate with Frosty aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
+      "title": "Last Day for Toy Drive Donations",
+      "category": "Parks & Recreation",
+      "date": "2026-12-14",
+      "dateLabel": "December 14, 2026",
+      "time": "",
+      "location": "Drop off donations to the Youth Bureau at 11 Amherst Place by Monday, December 14, White Plains, NY",
+      "summary": "Last Day for Toy Drive Donations is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4728&month=12&year=2026&day=14&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Last Day for Toy Drive Donations aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
       "title": "Wellness Connection",
       "category": "Learning",
       "date": "2026-12-14",
@@ -717,18 +654,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Craft and Chat",
-      "category": "Learning",
-      "date": "2026-12-16",
-      "dateLabel": "December 16, 2026",
-      "time": "4:00 PM – 5:00 PM",
-      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
-      "url": "https://calendar.whiteplainslibrary.org/event/18013496",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Know Your Rights Virtual Workshop",
       "category": "Workshop",
       "date": "2026-12-16",
@@ -749,18 +674,6 @@
       "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Join us to learn the basics of knitting.",
       "url": "https://calendar.whiteplainslibrary.org/event/17158753",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Storybook Dancing with Steffi Nossen School of Dance",
-      "category": "Learning",
-      "date": "2026-12-17",
-      "dateLabel": "December 17, 2026",
-      "time": "11:00 AM – 12:00 PM",
-      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Steffi Nossen School of Dance presents Storybook Dancing, a fun, movement-filled program for younger children!",
-      "url": "https://calendar.whiteplainslibrary.org/event/15908585",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -1147,18 +1060,6 @@
       "source": "White Plains High School Athletics"
     },
     {
-      "title": "Craft and Chat",
-      "category": "Learning",
-      "date": "2027-01-20",
-      "dateLabel": "January 20, 2027",
-      "time": "4:00 PM – 5:00 PM",
-      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
-      "url": "https://calendar.whiteplainslibrary.org/event/18013497",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Intro to Microsoft Excel, Part 3",
       "category": "Learning",
       "date": "2027-01-20",
@@ -1430,18 +1331,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Craft and Chat",
-      "category": "Learning",
-      "date": "2027-02-24",
-      "dateLabel": "February 24, 2027",
-      "time": "4:00 PM – 5:00 PM",
-      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
-      "url": "https://calendar.whiteplainslibrary.org/event/18013498",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Successfully Navigating College Admissions",
       "category": "Learning",
       "date": "2027-02-24",
@@ -1474,6 +1363,18 @@
       "location": "White Plains Public Library, Virtual, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Discover how to gather information about your Irish ancestors through U.S records and then where and how to look for them in Irish records.",
       "url": "https://calendar.whiteplainslibrary.org/event/17482312",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Hand Sewing Basics: No Machine Required!",
+      "category": "Workshop",
+      "date": "2027-03-13",
+      "dateLabel": "March 13, 2027",
+      "time": "2:00 PM – 4:00 PM",
+      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Discover the art and joy of hand sewing!",
+      "url": "https://calendar.whiteplainslibrary.org/event/17939799",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -1554,18 +1455,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Hand Sewing Basics: No Machine Required!",
-      "category": "Workshop",
-      "date": "2027-03-21",
-      "dateLabel": "March 21, 2027",
-      "time": "2:00 PM – 4:00 PM",
-      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Discover the art and joy of hand sewing!",
-      "url": "https://calendar.whiteplainslibrary.org/event/17939799",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Clean Energy Workforce Opportunity",
       "category": "Workshop",
       "date": "2027-03-22",
@@ -1588,6 +1477,18 @@
       "url": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-03-27",
       "ctaLabel": "Open county parks page",
       "source": "Westchester County Parks"
+    },
+    {
+      "title": "Virtual Teen Job Search Tips, Applications, Resumes & More",
+      "category": "Workshop",
+      "date": "2027-03-31",
+      "dateLabel": "March 31, 2027",
+      "time": "6:30 PM – 8:30 PM",
+      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Virtual Teen Job Search Tips, Applications, Resumes & More Wednesday, March 31, 2027 at 6:30pm A free virtual workshop conducted by professional Career…",
+      "url": "https://calendar.whiteplainslibrary.org/event/17803753",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
     },
     {
       "title": "White Plains Repair Cafe",
