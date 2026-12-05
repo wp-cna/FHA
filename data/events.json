@@ -1,45 +1,7 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-04",
-      "dateLabel": "December 4, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=4&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-04",
-      "dateLabel": "December 4, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=4&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "The Feeding Circle Baby Café",
-      "category": "Civic",
-      "date": "2026-12-04",
-      "dateLabel": "December 4, 2026",
-      "time": "11:45 AM – 1:00 PM",
-      "location": "White Plains Public Library, Story Trove, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "A warm, welcoming place to gather, share experiences, and receive guidance on breastfeeding and infant feeding.",
-      "url": "https://calendar.whiteplainslibrary.org/event/16611376",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
     {
       "title": "Santa's Mailbox",
       "category": "Community",
@@ -653,13 +615,13 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Know Your Rights Virtual Workshop",
+      "title": "Know Your Rights / Taller virtual: Conozca sus derechos",
       "category": "Workshop",
       "date": "2026-12-16",
       "dateLabel": "December 16, 2026",
       "time": "6:00 PM – 7:30 PM",
       "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "This workshop presented by Ardsley HEART will provide a clear overview of immigration policies and what they mean for individuals and families.",
+      "summary": "Know Your Rights Virtual Workshop Understanding your rights is the first step to staying safe and empowered.",
       "url": "https://calendar.whiteplainslibrary.org/event/18058518",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
@@ -883,6 +845,18 @@
       "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Join White Plains Librarian Barbara Wenglin to explore compelling readings from the rich anthology, The Best Medicine: Stories of Healing (ed.",
       "url": "https://calendar.whiteplainslibrary.org/event/17252267",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Virtual College Tours (in the Igloo)",
+      "category": "Learning",
+      "date": "2027-01-07",
+      "dateLabel": "January 7, 2027",
+      "time": "4:30 PM – 5:00 PM",
+      "location": "White Plains Public Library, The Igloo - Optimum Technology Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "This series of programs allows prospective students to virtually visit selected college campuses via the Igloo panoramic video room in the Library.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18094422",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -1179,6 +1153,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Bronx River History (in the Igloo)",
+      "category": "Learning",
+      "date": "2027-01-21",
+      "dateLabel": "January 21, 2027",
+      "time": "5:00 PM – 5:45 PM",
+      "location": "White Plains Public Library, The Igloo - Optimum Technology Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Learn about the history of the Bronx River.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18094488",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Earring Making Workshop",
       "category": "Workshop",
       "date": "2027-01-22",
@@ -1199,6 +1185,18 @@
       "location": "White Plains Public Library, Galaxy Hall, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "This event is intended for ages 10 and up, and we encourage parents and families to read the book along with their children and attend the event together!",
       "url": "https://calendar.whiteplainslibrary.org/event/17211936",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Virtual Tours (in the Igloo)",
+      "category": "Learning",
+      "date": "2027-01-24",
+      "dateLabel": "January 24, 2027",
+      "time": "2:15 PM – 2:45 PM",
+      "location": "White Plains Public Library, The Igloo - Optimum Technology Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "This series of programs allows participants to virtually visit selected locations via the Igloo panoramic video room in the Library.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18094408",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -1406,7 +1404,7 @@
       "category": "Workshop",
       "date": "2027-02-22",
       "dateLabel": "February 22, 2027",
-      "time": "6:00 PM – 7:00 PM",
+      "time": "4:00 PM – 5:00 PM",
       "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Interested in learning more about applying to and attending one of the City University of New York (CUNY) schools?",
       "url": "https://calendar.whiteplainslibrary.org/event/18040724",
@@ -1618,6 +1616,18 @@
       "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Virtual Teen Job Search Tips, Applications, Resumes & More Wednesday, March 31, 2027 at 6:30pm A free virtual workshop conducted by professional Career…",
       "url": "https://calendar.whiteplainslibrary.org/event/17803753",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Sustainable White Plains",
+      "category": "Learning",
+      "date": "2027-04-03",
+      "dateLabel": "April 3, 2027",
+      "time": "12:00 AM – 11:59 PM",
+      "location": "White Plains Public Library, Auditorium,Library Plaza,Museum Gallery,Rotary Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Details to follow",
+      "url": "https://calendar.whiteplainslibrary.org/event/17327301",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
