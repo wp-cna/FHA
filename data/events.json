@@ -1,33 +1,7 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-05",
-      "dateLabel": "December 5, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=5&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-05",
-      "dateLabel": "December 5, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=5&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
     {
       "title": "Santa's Mailbox",
       "category": "Community",
@@ -166,18 +140,6 @@
       "ctaLabel": "Open city page",
       "source": "City of White Plains",
       "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Neighborhood Conditions Coordinator",
-      "category": "Learning",
-      "date": "2026-12-08",
-      "dateLabel": "December 8, 2026",
-      "time": "10:00 AM – 1:00 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Topics that she can assist with include, but are not limited to: Code enforcement information and guidance Tenant rights information and guidance Housing…",
-      "url": "https://calendar.whiteplainslibrary.org/event/17831761",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
     },
     {
       "title": "WOW Factor: Developing Your Personal Brand",
@@ -402,18 +364,6 @@
       "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
-      "title": "Neighborhood Conditions Coordinator",
-      "category": "Learning",
-      "date": "2026-12-11",
-      "dateLabel": "December 11, 2026",
-      "time": "10:00 AM – 1:00 PM",
-      "location": "White Plains Public Library, Classroom 1, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Topics that she can assist with include, but are not limited to: Code enforcement information and guidance Tenant rights information and guidance Housing…",
-      "url": "https://calendar.whiteplainslibrary.org/event/18029495",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Creative Upcycling: The Junk Journal Workshop",
       "category": "Workshop",
       "date": "2026-12-11",
@@ -635,18 +585,6 @@
       "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Join us to learn the basics of knitting.",
       "url": "https://calendar.whiteplainslibrary.org/event/17158753",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Neighborhood Conditions Coordinator",
-      "category": "Learning",
-      "date": "2026-12-17",
-      "dateLabel": "December 17, 2026",
-      "time": "10:00 AM – 1:00 PM",
-      "location": "White Plains Public Library, Classroom 1, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Topics that she can assist with include, but are not limited to: Code enforcement information and guidance Tenant rights information and guidance Housing…",
-      "url": "https://calendar.whiteplainslibrary.org/event/17831768",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
