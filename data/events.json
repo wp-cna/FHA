@@ -1,107 +1,7 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-08",
-      "dateLabel": "December 8, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=8&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-08",
-      "dateLabel": "December 8, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=8&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "WOW Factor: Developing Your Personal Brand",
-      "category": "Workshop",
-      "date": "2026-12-08",
-      "dateLabel": "December 8, 2026",
-      "time": "2:00 PM – 3:00 PM",
-      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Participants will explore what a personal brand is, and how their experience, organizational skills, communication skills, dependability, ability to be a team…",
-      "url": "https://calendar.whiteplainslibrary.org/event/17939920",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Affordable Housing in White Plains",
-      "category": "Civic",
-      "date": "2026-12-08",
-      "dateLabel": "December 8, 2026",
-      "time": "5:30 PM – 7:30 PM",
-      "location": "White Plains Public Library, Classroom 1, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Sponsored by the City of White Plains Planning Department.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17385101",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "How to Help Cats in Your Neighborhood",
-      "category": "Civic",
-      "date": "2026-12-08",
-      "dateLabel": "December 8, 2026",
-      "time": "7:00 PM – 8:00 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join the Cat Protection Council of Westchester for a brief presentation, Q & A session, and demonstration of Trap-Neuter-Vaccinate-Return (TNVR).",
-      "url": "https://calendar.whiteplainslibrary.org/event/17616119",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Boys Varsity Ice Hockey at Harrison",
-      "category": "Sports",
-      "date": "2026-12-08",
-      "dateLabel": "December 8, 2026",
-      "time": "8:45 PM",
-      "location": "Playland",
-      "summary": "Boys Varsity Ice Hockey travels to face Harrison at Playland.",
-      "url": "/sports/ice-hockey/",
-      "ctaLabel": "See the full schedule",
-      "source": "White Plains High School Athletics"
-    },
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-09",
-      "dateLabel": "December 9, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=9&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-09",
-      "dateLabel": "December 9, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=9&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
     {
       "title": "Westchester Breathes",
       "category": "Learning",
@@ -163,32 +63,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-10",
-      "dateLabel": "December 10, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=10&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-10",
-      "dateLabel": "December 10, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=10&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Learn about 3D Printing (in the Igloo)",
       "category": "Learning",
       "date": "2026-12-10",
@@ -213,32 +87,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-11",
-      "dateLabel": "December 11, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=11&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-11",
-      "dateLabel": "December 11, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=11&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Creative Upcycling: The Junk Journal Workshop",
       "category": "Workshop",
       "date": "2026-12-11",
@@ -249,32 +97,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17212945",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-12",
-      "dateLabel": "December 12, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=12&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-12",
-      "dateLabel": "December 12, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=12&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "Miller House Open House",
@@ -301,58 +123,6 @@
       "source": "White Plains High School Athletics"
     },
     {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-13",
-      "dateLabel": "December 13, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=13&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-13",
-      "dateLabel": "December 13, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=13&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Skate with Frosty",
-      "category": "Parks & Recreation",
-      "date": "2026-12-13",
-      "dateLabel": "December 13, 2026",
-      "time": "1:00 PM – 3:00 PM",
-      "location": "Ebersole Ice Rink, White Plains, NY",
-      "summary": "Skate with Frosty is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4578&month=12&year=2026&day=13&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Skate with Frosty aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Last Day for Toy Drive Donations",
-      "category": "Parks & Recreation",
-      "date": "2026-12-14",
-      "dateLabel": "December 14, 2026",
-      "time": "",
-      "location": "Drop off donations to the Youth Bureau at 11 Amherst Place by Monday, December 14, White Plains, NY",
-      "summary": "Last Day for Toy Drive Donations is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4728&month=12&year=2026&day=14&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Last Day for Toy Drive Donations aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Wellness Connection",
       "category": "Learning",
       "date": "2026-12-14",
@@ -377,32 +147,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Transportation Commission Meeting",
-      "category": "Civic",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "9:15 AM – 10:15 AM",
-      "location": "City Hall Common Council Chambers, White Plains, NY",
-      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3663&month=12&year=2026&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Holiday Luncheon",
-      "category": "Parks & Recreation",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "11:30 AM – 1:30 PM",
-      "location": "White Plains Community Center - 65 Mitchell Place, White Plains, NY",
-      "summary": "Holiday Luncheon is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4572&month=12&year=2026&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Holiday Luncheon aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Smiles Through Slime",
       "category": "Workshop",
       "date": "2026-12-15",
@@ -413,19 +157,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17701928",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "Planning Board Meeting",
-      "category": "Civic",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4360&month=12&year=2026&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "Westchester Breathes",
@@ -488,19 +219,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Conservation Board Meeting",
-      "category": "Civic",
-      "date": "2026-12-21",
-      "dateLabel": "December 21, 2026",
-      "time": "7:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4148&month=12&year=2026&day=21&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Graphic Novel Chat & BINGO: Snowlands: A Blood Moon",
       "category": "Learning",
       "date": "2026-12-22",
@@ -511,19 +229,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17255176",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "Christmas - City Offices Closed",
-      "category": "Community",
-      "date": "2026-12-25",
-      "dateLabel": "December 25, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Christmas - City Offices Closed is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4719&month=12&year=2026&day=25&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Christmas - City Offices Closed aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "Virtual College Tours (in the Igloo)",
@@ -562,45 +267,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "New Year's Eve Family Spectacular",
-      "category": "Family",
-      "date": "2026-12-31",
-      "dateLabel": "December 31, 2026",
-      "time": "10:30 PM",
-      "location": "Main St. and Court St., White Plains, NY",
-      "summary": "New Year's Eve Family Spectacular is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4577&month=12&year=2026&day=31&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "New Year's Eve Family Spectacular aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "New Year's Day - City Offices Closed",
-      "category": "Community",
-      "date": "2027-01-01",
-      "dateLabel": "January 1, 2027",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "New Year's Day - City Offices Closed is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4725&month=1&year=2027&day=1&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "New Year's Day - City Offices Closed aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Common Council Meeting",
-      "category": "Civic",
-      "date": "2027-01-04",
-      "dateLabel": "January 4, 2027",
-      "time": "7:00 PM",
-      "location": "Common Council Chamber, 255 Main Street, 2nd Floor, White Plains NY 10601",
-      "summary": "Common Council Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3612&month=1&year=2027&day=4&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Common Council Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Intro to Microsoft Excel, Part 1",
       "category": "Learning",
       "date": "2027-01-06",
@@ -611,31 +277,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17981278",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "Virtual Poetry Open Mic",
-      "category": "Learning",
-      "date": "2027-01-06",
-      "dateLabel": "January 6, 2027",
-      "time": "7:00 PM – 9:00 PM",
-      "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join Zork and Tim for our monthly virtual Poetry Open Mic!",
-      "url": "https://calendar.whiteplainslibrary.org/event/18060847",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Zoning Board of Appeals",
-      "category": "Civic",
-      "date": "2027-01-06",
-      "dateLabel": "January 6, 2027",
-      "time": "7:00 PM – 9:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Zoning Board of Appeals is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4241&month=1&year=2027&day=6&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Zoning Board of Appeals aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "Short-Story/Film Discussion Series",
@@ -746,19 +387,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Fall/Winter Birthday Luncheon",
-      "category": "Parks & Recreation",
-      "date": "2027-01-13",
-      "dateLabel": "January 13, 2027",
-      "time": "11:30 AM – 1:30 PM",
-      "location": "White Plains Community Center - 65 Mitchell Place, White Plains, NY",
-      "summary": "Fall/Winter Birthday Luncheon is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4571&month=1&year=2027&day=13&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Fall/Winter Birthday Luncheon aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Intro to Microsoft Excel, Part 2",
       "category": "Learning",
       "date": "2027-01-13",
@@ -829,57 +457,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17432643",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "Martin Luther King Jr. Day - City Offices Closed",
-      "category": "Community",
-      "date": "2027-01-18",
-      "dateLabel": "January 18, 2027",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Martin Luther King Jr.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4723&month=1&year=2027&day=18&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains"
-    },
-    {
-      "title": "Conservation Board Meeting",
-      "category": "Civic",
-      "date": "2027-01-18",
-      "dateLabel": "January 18, 2027",
-      "time": "7:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4149&month=1&year=2027&day=18&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Transportation Commission Meeting",
-      "category": "Civic",
-      "date": "2027-01-19",
-      "dateLabel": "January 19, 2027",
-      "time": "9:15 AM – 10:15 AM",
-      "location": "City Hall Common Council Chambers, White Plains, NY",
-      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3664&month=1&year=2027&day=19&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Planning Board Meeting",
-      "category": "Civic",
-      "date": "2027-01-19",
-      "dateLabel": "January 19, 2027",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4361&month=1&year=2027&day=19&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "Boys Varsity Bowling vs. Harrison",
@@ -1038,19 +615,6 @@
       "source": "White Plains High School Athletics"
     },
     {
-      "title": "CDBG - 2027-2028 Annual Action Plan Public Hearing 1",
-      "category": "Civic",
-      "date": "2027-01-28",
-      "dateLabel": "January 28, 2027",
-      "time": "6:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "CDBG - 2027-2028 Annual Action Plan Public Hearing 1 is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4704&month=1&year=2027&day=28&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "CDBG - 2027-2028 Annual Action Plan Public Hearing 1 aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Miller House Open House",
       "category": "Parks & Recreation",
       "date": "2027-01-30",
@@ -1071,18 +635,6 @@
       "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Who Am I? Poetry Writing & Open Mic Experience Participants will engage in a powerful self-reflective writing experience designed to explore self-identity,…",
       "url": "https://calendar.whiteplainslibrary.org/event/17612028",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Virtual Poetry Open Mic",
-      "category": "Learning",
-      "date": "2027-02-03",
-      "dateLabel": "February 3, 2027",
-      "time": "7:00 PM – 9:00 PM",
-      "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join Zork and Tim for our monthly virtual Poetry Open Mic!",
-      "url": "https://calendar.whiteplainslibrary.org/event/18060848",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -1123,32 +675,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Black History Month Celebration",
-      "category": "Parks & Recreation",
-      "date": "2027-02-11",
-      "dateLabel": "February 11, 2027",
-      "time": "11:30 AM – 1:30 PM",
-      "location": "White Plains Community Center - 65 Mitchell Place, White Plains, NY",
-      "summary": "Black History Month Celebration is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4559&month=2&year=2027&day=11&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Black History Month Celebration aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Intergenerational Valentine's Day Dinner Dance",
-      "category": "Parks & Recreation",
-      "date": "2027-02-11",
-      "dateLabel": "February 11, 2027",
-      "time": "5:00 PM – 8:00 PM",
-      "location": "White Plains Community Center, 65 Mitchell Place, White Plains, NY",
-      "summary": "Intergenerational Valentine's Day Dinner Dance is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4574&month=2&year=2027&day=11&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Intergenerational Valentine's Day Dinner Dance aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Affordable Housing in White Plains",
       "category": "Civic",
       "date": "2027-02-11",
@@ -1159,58 +685,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17385103",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "Presidents Day - City Offices Closed",
-      "category": "Community",
-      "date": "2027-02-15",
-      "dateLabel": "February 15, 2027",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Presidents Day - City Offices Closed is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4724&month=2&year=2027&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Presidents Day - City Offices Closed aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Conservation Board Meeting",
-      "category": "Civic",
-      "date": "2027-02-15",
-      "dateLabel": "February 15, 2027",
-      "time": "7:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4150&month=2&year=2027&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Transportation Commission Meeting",
-      "category": "Civic",
-      "date": "2027-02-16",
-      "dateLabel": "February 16, 2027",
-      "time": "9:15 AM – 10:15 AM",
-      "location": "City Hall Common Council Chambers, White Plains, NY",
-      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3665&month=2&year=2027&day=16&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Planning Board Meeting",
-      "category": "Civic",
-      "date": "2027-02-16",
-      "dateLabel": "February 16, 2027",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4362&month=2&year=2027&day=16&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "CUNY Information Session",
@@ -1261,18 +735,6 @@
       "source": "Westchester County Parks"
     },
     {
-      "title": "Virtual Poetry Open Mic",
-      "category": "Learning",
-      "date": "2027-03-03",
-      "dateLabel": "March 3, 2027",
-      "time": "7:00 PM – 9:00 PM",
-      "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join Zork and Tim for our monthly virtual Poetry Open Mic!",
-      "url": "https://calendar.whiteplainslibrary.org/event/18060849",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Genealogy: Kiss Me, I'm Irish!",
       "category": "Learning",
       "date": "2027-03-04",
@@ -1297,45 +759,6 @@
       "source": "White Plains Public Library"
     },
     {
-      "title": "Conservation Board Meeting",
-      "category": "Civic",
-      "date": "2027-03-15",
-      "dateLabel": "March 15, 2027",
-      "time": "7:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4151&month=3&year=2027&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Transportation Commission Meeting",
-      "category": "Civic",
-      "date": "2027-03-16",
-      "dateLabel": "March 16, 2027",
-      "time": "9:15 AM – 10:15 AM",
-      "location": "City Hall Common Council Chambers, White Plains, NY",
-      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3666&month=3&year=2027&day=16&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "St. Patrick's Day Luncheon",
-      "category": "Parks & Recreation",
-      "date": "2027-03-16",
-      "dateLabel": "March 16, 2027",
-      "time": "11:30 AM – 1:30 PM",
-      "location": "White Plains Community Center - 65 Mitchell Place, White Plains, NY",
-      "summary": "St. Patrick's Day Luncheon is listed on the official White Plains city calendar. It is set for White Plains Community Center - 65 Mitchell Place, White…",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4567&month=3&year=2027&day=16&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "St. Patrick's Day Luncheon aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
       "title": "Youth Employment Info Session",
       "category": "Learning",
       "date": "2027-03-16",
@@ -1346,19 +769,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/18083736",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "Planning Board Meeting",
-      "category": "Civic",
-      "date": "2027-03-16",
-      "dateLabel": "March 16, 2027",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4363&month=3&year=2027&day=16&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "Let's Talk About Healthy Relationships",
@@ -1443,110 +853,6 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17327301",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
-    },
-    {
-      "title": "White Plains Repair Cafe",
-      "category": "Learning",
-      "date": "2027-04-03",
-      "dateLabel": "April 3, 2027",
-      "time": "10:00 AM",
-      "location": "White Plains Public Library, White Plains, NY",
-      "summary": "White Plains Repair Cafe is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4727&month=4&year=2027&day=3&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Repair Cafe aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "CDBG - Annual Action Plan 2027-2028 - Public Hearing 2",
-      "category": "Civic",
-      "date": "2027-04-08",
-      "dateLabel": "April 8, 2027",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "CDBG - Annual Action Plan 2027-2028 - Public Hearing 2 is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4705&month=4&year=2027&day=8&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "CDBG - Annual Action Plan 2027-2028 - Public Hearing 2 aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Conservation Board Meeting",
-      "category": "Civic",
-      "date": "2027-04-19",
-      "dateLabel": "April 19, 2027",
-      "time": "7:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4152&month=4&year=2027&day=19&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Transportation Commission Meeting",
-      "category": "Civic",
-      "date": "2027-04-20",
-      "dateLabel": "April 20, 2027",
-      "time": "9:15 AM – 10:15 AM",
-      "location": "City Hall Common Council Chambers, White Plains, NY",
-      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3667&month=4&year=2027&day=20&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Planning Board Meeting",
-      "category": "Civic",
-      "date": "2027-04-20",
-      "dateLabel": "April 20, 2027",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4364&month=4&year=2027&day=20&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Conservation Board Meeting",
-      "category": "Civic",
-      "date": "2027-05-17",
-      "dateLabel": "May 17, 2027",
-      "time": "7:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4153&month=5&year=2027&day=17&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Transportation Commission Meeting",
-      "category": "Civic",
-      "date": "2027-05-18",
-      "dateLabel": "May 18, 2027",
-      "time": "9:15 AM – 10:15 AM",
-      "location": "City Hall Common Council Chambers, White Plains, NY",
-      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3668&month=5&year=2027&day=18&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Planning Board Meeting",
-      "category": "Civic",
-      "date": "2027-05-18",
-      "dateLabel": "May 18, 2027",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4365&month=5&year=2027&day=18&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     }
   ]
 }
