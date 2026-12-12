@@ -1,45 +1,7 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Santa's Mailbox",
-      "category": "Community",
-      "date": "2026-12-11",
-      "dateLabel": "December 11, 2026",
-      "time": "",
-      "location": "City Hall, 255 Main St.",
-      "summary": "Santa's Mailbox is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=11&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Santa's Mailbox aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "White Plains Holiday Market",
-      "category": "Food & Downtown",
-      "date": "2026-12-11",
-      "dateLabel": "December 11, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Holiday Market is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=11&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Holiday Market aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Creative Upcycling: The Junk Journal Workshop",
-      "category": "Workshop",
-      "date": "2026-12-11",
-      "dateLabel": "December 11, 2026",
-      "time": "2:00 PM – 3:30 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Discover the art of junk journaling!",
-      "url": "https://calendar.whiteplainslibrary.org/event/17212945",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
     {
       "title": "Santa's Mailbox",
       "category": "Community",
@@ -177,6 +139,19 @@
       "url": "https://calendar.whiteplainslibrary.org/event/16986269",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
+    },
+    {
+      "title": "Design Review Board",
+      "category": "Civic",
+      "date": "2026-12-14",
+      "dateLabel": "December 14, 2026",
+      "time": "7:00 PM – 9:00 PM",
+      "location": "White Plains, White Plains, NY",
+      "summary": "Design Review Board is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4743&month=12&year=2026&day=14&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Design Review Board aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
       "title": "Transportation Commission Meeting",
@@ -864,6 +839,18 @@
       "url": "/sports/ice-hockey/",
       "ctaLabel": "See the full schedule",
       "source": "White Plains High School Athletics"
+    },
+    {
+      "title": "YWCA Workshop",
+      "category": "Workshop",
+      "date": "2027-01-28",
+      "dateLabel": "January 28, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Sister's Village E4th is a collaborative of the YWCA White Plains & Central Westchester, the Women's Mentoring Network, Inc., in partnership with Westchester…",
+      "url": "https://calendar.whiteplainslibrary.org/event/18175077",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
     },
     {
       "title": "CDBG - 2027-2028 Annual Action Plan Public Hearing 1",
