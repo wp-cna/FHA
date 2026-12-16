@@ -1,121 +1,7 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Last Day for Toy Drive Donations",
-      "category": "Parks & Recreation",
-      "date": "2026-12-14",
-      "dateLabel": "December 14, 2026",
-      "time": "",
-      "location": "Drop off donations to the Youth Bureau at 11 Amherst Place by Monday, December 14, White Plains, NY",
-      "summary": "Last Day for Toy Drive Donations is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4728&month=12&year=2026&day=14&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Last Day for Toy Drive Donations aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Wellness Connection",
-      "category": "Learning",
-      "date": "2026-12-14",
-      "dateLabel": "December 14, 2026",
-      "time": "4:00 PM – 5:00 PM",
-      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join Jeffrey from Inclure, a program developed by the Harris Project & WJCS that brings teens together for fun, supportive, and wellness-centered programming.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17682457",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "CUNY Information Session",
-      "category": "Workshop",
-      "date": "2026-12-14",
-      "dateLabel": "December 14, 2026",
-      "time": "6:00 PM – 7:00 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Interested in learning more about applying to and attending one of the City University of New York (CUNY) schools?",
-      "url": "https://calendar.whiteplainslibrary.org/event/16986269",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Design Review Board",
-      "category": "Civic",
-      "date": "2026-12-14",
-      "dateLabel": "December 14, 2026",
-      "time": "7:00 PM – 9:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Design Review Board is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4743&month=12&year=2026&day=14&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Design Review Board aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Transportation Commission Meeting",
-      "category": "Civic",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "9:15 AM – 10:15 AM",
-      "location": "City Hall Common Council Chambers, White Plains, NY",
-      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3663&month=12&year=2026&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Holiday Luncheon",
-      "category": "Parks & Recreation",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "11:30 AM – 1:30 PM",
-      "location": "White Plains Community Center - 65 Mitchell Place, White Plains, NY",
-      "summary": "Holiday Luncheon is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4572&month=12&year=2026&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Holiday Luncheon aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Board of Ethics Meeting",
-      "category": "Civic",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "3:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Board of Ethics Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4742&month=12&year=2026&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Board of Ethics Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Smiles Through Slime",
-      "category": "Workshop",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "4:00 PM – 5:00 PM",
-      "location": "White Plains Public Library, Galaxy Hall, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Smiles Through Slime is a fun, hands-on workshop where kids can make their own slime to take home while learning about the science behind it!",
-      "url": "https://calendar.whiteplainslibrary.org/event/17701928",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Planning Board Meeting",
-      "category": "Civic",
-      "date": "2026-12-15",
-      "dateLabel": "December 15, 2026",
-      "time": "7:00 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4360&month=12&year=2026&day=15&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
     {
       "title": "Westchester Breathes",
       "category": "Learning",
@@ -412,6 +298,18 @@
       "source": "Westchester County Parks"
     },
     {
+      "title": "Wellness Connection",
+      "category": "Learning",
+      "date": "2027-01-11",
+      "dateLabel": "January 11, 2027",
+      "time": "4:00 PM – 5:00 PM",
+      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join Jeffrey from Inclure, a program developed by the Harris Project & WJCS that brings teens together for fun, supportive, and wellness-centered programming.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18192620",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Youth Employment Info Session",
       "category": "Learning",
       "date": "2027-01-12",
@@ -656,6 +554,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Hotter Together at HotWorx",
+      "category": "Food & Downtown",
+      "date": "2027-01-21",
+      "dateLabel": "January 21, 2027",
+      "time": "6:00 PM – 8:00 PM",
+      "location": "Downtown White Plains, Downtown White Plains, NY 10601",
+      "summary": "Downtown Meet-ups PresentsHotter Together at HotWorxThursday, January 21 | 6 PM – 8 PM Get your sweat on for the new year at the hottest workout studio in Downtown…",
+      "url": "https://wpbid.com/events/hotter-together-at-hotworx/",
+      "ctaLabel": "Open event page",
+      "source": "White Plains Business Improvement District"
+    },
+    {
       "title": "Earring Making Workshop",
       "category": "Workshop",
       "date": "2027-01-22",
@@ -789,6 +699,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "League of Women Voters Brown Bag Luncheon",
+      "category": "Learning",
+      "date": "2027-02-03",
+      "dateLabel": "February 3, 2027",
+      "time": "12:00 PM – 2:00 PM",
+      "location": "White Plains Public Library, Museum Gallery, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Bring your lunch and join us for a conversation with Westchester County Clerk Tom Roach!",
+      "url": "https://calendar.whiteplainslibrary.org/event/18204820",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Zoning Board of Appeals",
       "category": "Civic",
       "date": "2027-02-03",
@@ -822,6 +744,18 @@
       "location": "White Plains Public Library, Story Trove, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "A warm, welcoming place to gather, share experiences, and receive guidance on breastfeeding and infant feeding.",
       "url": "https://calendar.whiteplainslibrary.org/event/17966267",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Wellness Connection",
+      "category": "Learning",
+      "date": "2027-02-08",
+      "dateLabel": "February 8, 2027",
+      "time": "4:00 PM – 5:00 PM",
+      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join Jeffrey from Inclure, a program developed by the Harris Project & WJCS that brings teens together for fun, supportive, and wellness-centered programming.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18192621",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -940,6 +874,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Wellness Connection",
+      "category": "Learning",
+      "date": "2027-02-22",
+      "dateLabel": "February 22, 2027",
+      "time": "4:00 PM – 5:00 PM",
+      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join Jeffrey from Inclure, a program developed by the Harris Project & WJCS that brings teens together for fun, supportive, and wellness-centered programming.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18192622",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Youth Employment Info Session",
       "category": "Learning",
       "date": "2027-02-23",
@@ -948,18 +894,6 @@
       "location": "White Plains Public Library, Edge Living Room, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Janet Spencer from the White Plains Youth Bureau's Youth Employment Services office will be here to discuss and answer questions.",
       "url": "https://calendar.whiteplainslibrary.org/event/18083735",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "YWCA Workshop",
-      "category": "Workshop",
-      "date": "2027-02-24",
-      "dateLabel": "February 24, 2027",
-      "time": "6:00 PM – 7:30 PM",
-      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Sister's Village E4th is a collaborative of the YWCA White Plains & Central Westchester, the Women's Mentoring Network, Inc., in partnership with Westchester…",
-      "url": "https://calendar.whiteplainslibrary.org/event/18153877",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -986,6 +920,18 @@
       "url": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-02-27",
       "ctaLabel": "Open county parks page",
       "source": "Westchester County Parks"
+    },
+    {
+      "title": "League of Women Voters Brown Bag Luncheon",
+      "category": "Civic",
+      "date": "2027-03-03",
+      "dateLabel": "March 3, 2027",
+      "time": "12:00 PM – 2:00 PM",
+      "location": "White Plains Public Library, Museum Gallery, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Bring your lunch and join us for a conversation with the new members of the Common Council!",
+      "url": "https://calendar.whiteplainslibrary.org/event/18204942",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
     },
     {
       "title": "Zoning Board of Appeals",
@@ -1157,18 +1103,6 @@
       "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "&iexcl;Acomp&aacute;&ntilde;enos y disfrute de una noche llena de talento y creatividad!",
       "url": "https://calendar.whiteplainslibrary.org/event/18154126",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "YWCA Workshop",
-      "category": "Workshop",
-      "date": "2027-03-31",
-      "dateLabel": "March 31, 2027",
-      "time": "6:00 PM – 7:30 PM",
-      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Sister's Village E4th is a collaborative of the YWCA White Plains & Central Westchester, the Women's Mentoring Network, Inc., in partnership with Westchester…",
-      "url": "https://calendar.whiteplainslibrary.org/event/18153878",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
