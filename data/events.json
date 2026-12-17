@@ -1,56 +1,7 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Westchester Breathes",
-      "category": "Learning",
-      "date": "2026-12-16",
-      "dateLabel": "December 16, 2026",
-      "time": "1:00 PM – 2:00 PM",
-      "location": "White Plains Public Library, Galaxy Hall, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Participate in a program of gentle movement, breathing and relaxation exercises shown to reduce the experience of stress and have a positive impact on health…",
-      "url": "https://calendar.whiteplainslibrary.org/event/17589097",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "White Plains Urban Renewal Agency Special Meeting",
-      "category": "Civic",
-      "date": "2026-12-16",
-      "dateLabel": "December 16, 2026",
-      "time": "3:15 PM – 3:30 PM",
-      "location": "White Plains, White Plains, NY",
-      "summary": "White Plains Urban Renewal Agency Special Meeting is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4729&month=12&year=2026&day=16&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "White Plains Urban Renewal Agency Special Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
-    {
-      "title": "Know Your Rights / Taller virtual: Conozca sus derechos",
-      "category": "Workshop",
-      "date": "2026-12-16",
-      "dateLabel": "December 16, 2026",
-      "time": "6:00 PM – 7:30 PM",
-      "location": "White Plains Public Library, Ask Staff For More Information, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Know Your Rights Virtual Workshop Understanding your rights is the first step to staying safe and empowered.",
-      "url": "https://calendar.whiteplainslibrary.org/event/18058518",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Learn to knit - Registration Required",
-      "category": "Workshop",
-      "date": "2026-12-16",
-      "dateLabel": "December 16, 2026",
-      "time": "6:00 PM – 7:30 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join us to learn the basics of knitting.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17158753",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
     {
       "title": "Virtual Tours (in the Igloo)",
       "category": "Learning",
@@ -470,6 +421,18 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
+      "title": "Friends of the Library Board Meeting",
+      "category": "Civic",
+      "date": "2027-01-20",
+      "dateLabel": "January 20, 2027",
+      "time": "10:00 AM – 11:30 AM",
+      "location": "White Plains Public Library, Board Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "The monthly meeting of the Friends of the White Plains Library board.",
+      "url": "https://calendar.whiteplainslibrary.org/event/17256750",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Boys Varsity Bowling vs. Harrison",
       "category": "Sports",
       "date": "2027-01-20",
@@ -492,6 +455,18 @@
       "url": "/sports/bowling/",
       "ctaLabel": "See the full schedule",
       "source": "White Plains High School Athletics"
+    },
+    {
+      "title": "Craft and Chat",
+      "category": "Learning",
+      "date": "2027-01-20",
+      "dateLabel": "January 20, 2027",
+      "time": "4:00 PM – 5:00 PM",
+      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18013497",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
     },
     {
       "title": "Intro to Microsoft Excel, Part 3",
@@ -862,6 +837,18 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
+      "title": "Friends of the Library Board Meeting",
+      "category": "Civic",
+      "date": "2027-02-17",
+      "dateLabel": "February 17, 2027",
+      "time": "10:00 AM – 11:30 AM",
+      "location": "White Plains Public Library, Board Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "The monthly meeting of the Friends of the White Plains Library board.",
+      "url": "https://calendar.whiteplainslibrary.org/event/17256751",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "CUNY Information Session",
       "category": "Workshop",
       "date": "2027-02-22",
@@ -898,6 +885,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Craft and Chat",
+      "category": "Learning",
+      "date": "2027-02-24",
+      "dateLabel": "February 24, 2027",
+      "time": "4:00 PM – 5:00 PM",
+      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18013498",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Successfully Navigating College Admissions",
       "category": "Learning",
       "date": "2027-02-24",
@@ -924,8 +923,8 @@
     {
       "title": "League of Women Voters Brown Bag Luncheon",
       "category": "Civic",
-      "date": "2027-03-03",
-      "dateLabel": "March 3, 2027",
+      "date": "2027-03-01",
+      "dateLabel": "March 1, 2027",
       "time": "12:00 PM – 2:00 PM",
       "location": "White Plains Public Library, Museum Gallery, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Bring your lunch and join us for a conversation with the new members of the Common Council!",
@@ -1035,6 +1034,18 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
+      "title": "Friends of the Library Board Meeting",
+      "category": "Civic",
+      "date": "2027-03-17",
+      "dateLabel": "March 17, 2027",
+      "time": "10:00 AM – 11:30 AM",
+      "location": "White Plains Public Library, Board Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "The monthly meeting of the Friends of the White Plains Library board.",
+      "url": "https://calendar.whiteplainslibrary.org/event/17256752",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Let's Talk About Healthy Relationships",
       "category": "Learning",
       "date": "2027-03-17",
@@ -1103,6 +1114,18 @@
       "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "&iexcl;Acomp&aacute;&ntilde;enos y disfrute de una noche llena de talento y creatividad!",
       "url": "https://calendar.whiteplainslibrary.org/event/18154126",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Craft and Chat",
+      "category": "Learning",
+      "date": "2027-03-31",
+      "dateLabel": "March 31, 2027",
+      "time": "4:00 PM – 5:00 PM",
+      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18013499",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
