@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
     {
@@ -237,6 +237,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "77th Annual Cheerleading Invitational",
+      "category": "Community",
+      "date": "2027-01-13",
+      "dateLabel": "January 13, 2027",
+      "time": "4:30 PM – 9:00 PM",
+      "location": "Westchester County Center, 198 Central Avenue, White Plains, NY, 10606",
+      "summary": "The stage is set for the 77th Annual Westchester County Cheerleading Invitational, at which cheerleaders from high schools and middle schools across the county…",
+      "url": "https://parksevents.westchestercountyny.gov/event/77th-annual-cheerleading-invitational/2027-01-13",
+      "ctaLabel": "Open county parks page",
+      "source": "Westchester County Parks"
+    },
+    {
       "title": "Affordable Housing in White Plains",
       "category": "Civic",
       "date": "2027-01-13",
@@ -259,6 +271,18 @@
       "url": "https://calendar.whiteplainslibrary.org/event/18084387",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
+    },
+    {
+      "title": "77th Annual Cheerleading Invitational",
+      "category": "Community",
+      "date": "2027-01-14",
+      "dateLabel": "January 14, 2027",
+      "time": "8:00 AM – 5:00 PM",
+      "location": "Westchester County Center, 198 Central Avenue, White Plains, NY, 10606",
+      "summary": "The stage is set for the 77th Annual Westchester County Cheerleading Invitational, at which cheerleaders from high schools and middle schools across the county…",
+      "url": "https://parksevents.westchestercountyny.gov/event/77th-annual-cheerleading-invitational/2027-01-14",
+      "ctaLabel": "Open county parks page",
+      "source": "Westchester County Parks"
     },
     {
       "title": "Girls Varsity Basketball vs. Harrison",
@@ -384,18 +408,6 @@
       "source": "White Plains High School Athletics"
     },
     {
-      "title": "Craft and Chat",
-      "category": "Learning",
-      "date": "2027-01-20",
-      "dateLabel": "January 20, 2027",
-      "time": "4:00 PM – 5:00 PM",
-      "location": "White Plains Public Library, Edge Media Lab, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
-      "url": "https://calendar.whiteplainslibrary.org/event/18013497",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Intro to Microsoft Excel, Part 3",
       "category": "Learning",
       "date": "2027-01-20",
@@ -504,6 +516,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Craft and Chat",
+      "category": "Learning",
+      "date": "2027-01-26",
+      "dateLabel": "January 26, 2027",
+      "time": "4:00 PM – 5:00 PM",
+      "location": "White Plains Public Library, Edge Living Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18013497",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "My Ideal White Plains: A Cross Generational Conversation",
       "category": "Learning",
       "date": "2027-01-26",
@@ -575,6 +599,18 @@
       "ctaLabel": "Open city page",
       "source": "City of White Plains",
       "summary_es": "CDBG - 2027-2028 Annual Action Plan Public Hearing 1 aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Miller House Open House",
+      "category": "Parks & Recreation",
+      "date": "2027-01-30",
+      "dateLabel": "January 30, 2027",
+      "time": "11:00 AM – 1:00 PM",
+      "location": "The Miller House, 140 Virginia Road, White Plains, NY, 10603",
+      "summary": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and…",
+      "url": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-01-30",
+      "ctaLabel": "Open county parks page",
+      "source": "Westchester County Parks"
     },
     {
       "title": "Who am I? A Poetry writing and Open Mic Experience",
@@ -848,6 +884,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Miller House Open House",
+      "category": "Parks & Recreation",
+      "date": "2027-02-27",
+      "dateLabel": "February 27, 2027",
+      "time": "11:00 AM – 1:00 PM",
+      "location": "The Miller House, 140 Virginia Road, White Plains, NY, 10603",
+      "summary": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and…",
+      "url": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-02-27",
+      "ctaLabel": "Open county parks page",
+      "source": "Westchester County Parks"
+    },
+    {
       "title": "League of Women Voters Brown Bag Luncheon",
       "category": "Civic",
       "date": "2027-03-01",
@@ -1019,6 +1067,18 @@
       "url": "https://calendar.whiteplainslibrary.org/event/17128789",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
+    },
+    {
+      "title": "Miller House Open House",
+      "category": "Parks & Recreation",
+      "date": "2027-03-27",
+      "dateLabel": "March 27, 2027",
+      "time": "11:00 AM – 1:00 PM",
+      "location": "The Miller House, 140 Virginia Road, White Plains, NY, 10603",
+      "summary": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and…",
+      "url": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-03-27",
+      "ctaLabel": "Open county parks page",
+      "source": "Westchester County Parks"
     },
     {
       "title": "Noches de Talento",
