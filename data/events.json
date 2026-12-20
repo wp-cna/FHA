@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
     {
@@ -46,7 +46,7 @@
       "dateLabel": "December 29, 2026",
       "time": "11:00 AM – 12:00 PM",
       "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Turtle Dance Music presents a Bubble, Comedy and Music Show: Reading Rocks!",
+      "summary": "Turtle Dance Music presents A Bubble, Comedy and Music Show: Reading Rocks!, featuring wonderful classic and original children&rsquo;s songs and tales.",
       "url": "https://calendar.whiteplainslibrary.org/event/17691887",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
@@ -1166,6 +1166,18 @@
       "ctaLabel": "Open city page",
       "source": "City of White Plains",
       "summary_es": "CDBG - Annual Action Plan 2027-2028 - Public Hearing 2 aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Cello and Piano Performance: Rhea-Scherer Duo",
+      "category": "Learning",
+      "date": "2027-04-18",
+      "dateLabel": "April 18, 2027",
+      "time": "2:00 PM – 3:00 PM",
+      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Formed in 2022, the Rhea-Scherer Duo prioritizes programming beyond the classical canon and has since collaborated on recordings of 20th and 21st century works.",
+      "url": "https://calendar.whiteplainslibrary.org/event/17335816",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
     },
     {
       "title": "Conservation Board Meeting",
