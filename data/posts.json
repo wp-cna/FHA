@@ -69,6 +69,23 @@
       "image": "./assets/posts/pasted-image-1795567209337.png",
       "source": "Michael Dalton",
       "expires": ""
+    },
+    {
+      "title": "Christmas Eve Service - Ridgeview Congregational Church",
+      "category": "Neighborhood Event",
+      "fh": true,
+      "date": "2026-12-24",
+      "dateLabel": "December 24, 2026",
+      "time": "6:30 PM",
+      "location": "Ridgeview Congregational Church",
+      "summary": "Ridgeview Church will be holding its beautiful and meaningful\nChristmas Eve Candlelight service in the sanctuary of the Church on Christmas Eve.  Refreshments will be served at 6:30 PM.  The Candlelight Service will begin at 7:00 PM",
+      "title_es": "",
+      "summary_es": "",
+      "url": "",
+      "ctaLabel": "",
+      "image": "./assets/posts/pasted-image-1798058783743.png",
+      "source": "Michael Dalton",
+      "expires": "2026-12-25"
     }
   ]
 }
