@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Graphic Novel Chat & BINGO: Snowlands: A Blood Moon",
-      "category": "Learning",
-      "date": "2026-12-22",
-      "dateLabel": "December 22, 2026",
-      "time": "5:00 PM – 6:00 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join us for some fun by talking about Snowlands: A Blood Moon by Morr Meroz!",
-      "url": "https://calendar.whiteplainslibrary.org/event/17255176",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
     {
       "title": "Christmas - City Offices Closed",
       "category": "Community",
@@ -372,18 +360,6 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
-      "title": "Friends of the Library Board Meeting",
-      "category": "Civic",
-      "date": "2027-01-20",
-      "dateLabel": "January 20, 2027",
-      "time": "10:00 AM – 11:30 AM",
-      "location": "White Plains Public Library, Board Room, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "The monthly meeting of the Friends of the White Plains Library board.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17256750",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Boys Varsity Bowling vs. Harrison",
       "category": "Sports",
       "date": "2027-01-20",
@@ -580,7 +556,7 @@
       "category": "Civic",
       "date": "2027-01-28",
       "dateLabel": "January 28, 2027",
-      "time": "6:00 PM – 7:00 PM",
+      "time": "6:00 PM – 7:30 PM",
       "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Join us for an empowering vision board experience, designed to help you imagine and navigate your path with clarity and purpose.",
       "url": "https://calendar.whiteplainslibrary.org/event/18175077",
@@ -812,18 +788,6 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
-      "title": "Friends of the Library Board Meeting",
-      "category": "Civic",
-      "date": "2027-02-17",
-      "dateLabel": "February 17, 2027",
-      "time": "10:00 AM – 11:30 AM",
-      "location": "White Plains Public Library, Board Room, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "The monthly meeting of the Friends of the White Plains Library board.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17256751",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "CUNY Information Session",
       "category": "Workshop",
       "date": "2027-02-22",
@@ -1009,18 +973,6 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
-      "title": "Friends of the Library Board Meeting",
-      "category": "Civic",
-      "date": "2027-03-17",
-      "dateLabel": "March 17, 2027",
-      "time": "10:00 AM – 11:30 AM",
-      "location": "White Plains Public Library, Board Room, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "The monthly meeting of the Friends of the White Plains Library board.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17256752",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
       "title": "Let's Talk About Healthy Relationships",
       "category": "Learning",
       "date": "2027-03-17",
@@ -1079,18 +1031,6 @@
       "url": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-03-27",
       "ctaLabel": "Open county parks page",
       "source": "Westchester County Parks"
-    },
-    {
-      "title": "Noches de Talento",
-      "category": "Learning",
-      "date": "2027-03-29",
-      "dateLabel": "March 29, 2027",
-      "time": "6:00 PM – 7:30 PM",
-      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "&iexcl;Acomp&aacute;&ntilde;enos y disfrute de una noche llena de talento y creatividad!",
-      "url": "https://calendar.whiteplainslibrary.org/event/18154126",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
     },
     {
       "title": "Craft and Chat",
