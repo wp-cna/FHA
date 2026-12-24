@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
     {
@@ -448,9 +448,9 @@
       "category": "Food & Downtown",
       "date": "2027-01-21",
       "dateLabel": "January 21, 2027",
-      "time": "6:00 PM – 8:00 PM",
+      "time": "5:30 PM – 8:00 PM",
       "location": "Downtown White Plains, Downtown White Plains, NY 10601",
-      "summary": "Downtown Meet-ups PresentsHotter Together at HotWorxThursday, January 21 | 6 PM – 8 PM Get your sweat on for the new year at the hottest workout studio in Downtown…",
+      "summary": "Downtown Meet-ups PresentsHotter Together at HotWorxThursday, January 21 | 5:30 PM – 8 PM Get hotter together at HOTWORX!",
       "url": "https://wpbid.com/events/hotter-together-at-hotworx/",
       "ctaLabel": "Open event page",
       "source": "White Plains Business Improvement District"
@@ -848,6 +848,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Storytelling Workshop for Adults",
+      "category": "Workshop",
+      "date": "2027-02-25",
+      "dateLabel": "February 25, 2027",
+      "time": "5:30 PM – 8:00 PM",
+      "location": "White Plains Public Library, Community Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Click here to learn more about the live storytelling event!",
+      "url": "https://calendar.whiteplainslibrary.org/event/17725194",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Miller House Open House",
       "category": "Parks & Recreation",
       "date": "2027-02-27",
@@ -858,6 +870,18 @@
       "url": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-02-27",
       "ctaLabel": "Open county parks page",
       "source": "Westchester County Parks"
+    },
+    {
+      "title": "Storytelling Performance",
+      "category": "Workshop",
+      "date": "2027-02-28",
+      "dateLabel": "February 28, 2027",
+      "time": "2:00 PM – 4:00 PM",
+      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Get lost in the ancient art of storytelling!",
+      "url": "https://calendar.whiteplainslibrary.org/event/17725200",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
     },
     {
       "title": "League of Women Voters Brown Bag Luncheon",
