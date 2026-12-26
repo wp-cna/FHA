@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Christmas - City Offices Closed",
-      "category": "Community",
-      "date": "2026-12-25",
-      "dateLabel": "December 25, 2026",
-      "time": "",
-      "location": "White Plains, White Plains, NY",
-      "summary": "Christmas - City Offices Closed is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4719&month=12&year=2026&day=25&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "Christmas - City Offices Closed aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
     {
       "title": "Virtual College Tours (in the Igloo)",
       "category": "Learning",
