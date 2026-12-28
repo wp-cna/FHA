@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Virtual College Tours (in the Igloo)",
-      "category": "Learning",
-      "date": "2026-12-27",
-      "dateLabel": "December 27, 2026",
-      "time": "2:00 PM – 2:45 PM",
-      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "This series of programs allows prospective students to virtually visit selected college campuses via the Igloo panoramic video room in the library.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17722399",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
     {
       "title": "Bubble, Comedy and Music Show feat. Turtle Dance Music",
       "category": "Learning",
