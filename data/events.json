@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
     {
@@ -173,6 +173,18 @@
       "url": "https://calendar.whiteplainslibrary.org/event/18018515",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
+    },
+    {
+      "title": "Restaurant Month 2027",
+      "category": "Food & Downtown",
+      "date": "2027-01-13",
+      "dateLabel": "January 13, 2027",
+      "time": "11:00 AM",
+      "location": "Downtown White Plains, Downtown White Plains, NY 10601",
+      "summary": "GET YOUR FORKS AND KNIVES READY!",
+      "url": "https://wpbid.com/events/restaurant-month-2027/",
+      "ctaLabel": "Open event page",
+      "source": "White Plains Business Improvement District"
     },
     {
       "title": "Fall/Winter Birthday Luncheon",
@@ -1032,6 +1044,18 @@
       "source": "Westchester County Parks"
     },
     {
+      "title": "Boys Varsity Lacrosse at Harrison",
+      "category": "Sports",
+      "date": "2027-03-30",
+      "dateLabel": "March 30, 2027",
+      "time": "5:00 PM",
+      "location": "LMK Turf Field",
+      "summary": "Boys Varsity Lacrosse travels to face Harrison at LMK Turf Field.",
+      "url": "/sports/lacrosse/",
+      "ctaLabel": "See the full schedule",
+      "source": "White Plains High School Athletics"
+    },
+    {
       "title": "Craft and Chat",
       "category": "Learning",
       "date": "2027-03-31",
@@ -1156,6 +1180,18 @@
       "ctaLabel": "Open city page",
       "source": "City of White Plains",
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Boys Varsity Baseball at Harrison",
+      "category": "Sports",
+      "date": "2027-04-21",
+      "dateLabel": "April 21, 2027",
+      "time": "4:30 PM",
+      "location": "Varsity Baseball Field",
+      "summary": "Boys Varsity Baseball travels to face Harrison at Varsity Baseball Field.",
+      "url": "/sports/baseball/",
+      "ctaLabel": "See the full schedule",
+      "source": "White Plains High School Athletics"
     },
     {
       "title": "Zoning Board of Appeals",
