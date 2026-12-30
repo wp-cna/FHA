@@ -1,31 +1,7 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "Bubble, Comedy and Music Show feat. Turtle Dance Music",
-      "category": "Learning",
-      "date": "2026-12-29",
-      "dateLabel": "December 29, 2026",
-      "time": "11:00 AM – 12:00 PM",
-      "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Turtle Dance Music presents A Bubble, Comedy and Music Show: Reading Rocks!, featuring wonderful classic and original children&rsquo;s songs and tales.",
-      "url": "https://calendar.whiteplainslibrary.org/event/17691887",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
-    {
-      "title": "Graphic Novel Chat & BINGO: Snowlands: A Blood Moon",
-      "category": "Learning",
-      "date": "2026-12-29",
-      "dateLabel": "December 29, 2026",
-      "time": "5:00 PM – 6:00 PM",
-      "location": "White Plains Public Library, Galaxy Hall, 100 Martine Avenue, White Plains, NY 10601",
-      "summary": "Join us for some fun by talking about Snowlands: A Blood Moon by Morr Meroz!",
-      "url": "https://calendar.whiteplainslibrary.org/event/17845174",
-      "ctaLabel": "Open library page",
-      "source": "White Plains Public Library"
-    },
     {
       "title": "New Year's Eve Family Spectacular",
       "category": "Family",
@@ -661,6 +637,18 @@
       "source": "White Plains Public Library"
     },
     {
+      "title": "Virtual Tours (in the Igloo)",
+      "category": "Learning",
+      "date": "2027-02-09",
+      "dateLabel": "February 9, 2027",
+      "time": "12:15 PM – 12:45 PM",
+      "location": "White Plains Public Library, The Igloo - Optimum Technology Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "This series of programs allows participants to virtually visit selected locations via the Igloo panoramic video room in the Library.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18317163",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "Intro to Google Sheets, Part 2",
       "category": "Learning",
       "date": "2027-02-10",
@@ -696,6 +684,18 @@
       "ctaLabel": "Open city page",
       "source": "City of White Plains",
       "summary_es": "Black History Month Celebration aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Bronx River History (in the Igloo)",
+      "category": "Learning",
+      "date": "2027-02-11",
+      "dateLabel": "February 11, 2027",
+      "time": "12:00 PM – 12:45 PM",
+      "location": "White Plains Public Library, The Igloo - Optimum Technology Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Learn about the history of the Bronx River.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18317208",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
     },
     {
       "title": "Intergenerational Valentine's Day Dinner Dance",
@@ -775,6 +775,18 @@
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
+      "title": "Virtual College Tours (in the Igloo)",
+      "category": "Learning",
+      "date": "2027-02-18",
+      "dateLabel": "February 18, 2027",
+      "time": "4:30 PM – 5:00 PM",
+      "location": "White Plains Public Library, The Igloo - Optimum Technology Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "This series of programs allows prospective students to virtually visit selected college campuses via the Igloo panoramic video room in the Library.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18317191",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
       "title": "CUNY Information Session",
       "category": "Workshop",
       "date": "2027-02-22",
@@ -831,6 +843,18 @@
       "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "We are offering this Zoom presentation to help families of high school juniors, sophomores and freshmen better understand the college admissions process and…",
       "url": "https://calendar.whiteplainslibrary.org/event/17863135",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "History of New Amsterdam (in the Igloo)",
+      "category": "Learning",
+      "date": "2027-02-25",
+      "dateLabel": "February 25, 2027",
+      "time": "5:00 PM – 5:45 PM",
+      "location": "White Plains Public Library, The Igloo - Optimum Technology Room, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Learn about New York City's early roots with the dutch settlement of New Amsterdam.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18317266",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
