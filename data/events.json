@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
     {
@@ -99,6 +99,18 @@
       "location": "White Plains Public Library, Story Trove, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "A warm, welcoming place to gather, share experiences, and receive guidance on breastfeeding and infant feeding.",
       "url": "https://calendar.whiteplainslibrary.org/event/17966266",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Opening Reception and Origami Workshop",
+      "category": "Workshop",
+      "date": "2027-01-09",
+      "dateLabel": "January 9, 2027",
+      "time": "2:00 PM – 4:00 PM",
+      "location": "White Plains Public Library, Museum Gallery, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Meet exhibiting artist Sato Yamamoto to learn about \"Printed Light\" -- the latest exhibit on display in the Library's Museum Gallery.",
+      "url": "https://calendar.whiteplainslibrary.org/event/16343518",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -256,6 +268,18 @@
       "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "Have you ever wondered why your house has that weird nook that seems to serve no purpose?",
       "url": "https://calendar.whiteplainslibrary.org/event/17756841",
+      "ctaLabel": "Open library page",
+      "source": "White Plains Public Library"
+    },
+    {
+      "title": "Learn to knit - Registration Required",
+      "category": "Workshop",
+      "date": "2027-01-15",
+      "dateLabel": "January 15, 2027",
+      "time": "2:00 PM – 3:00 PM",
+      "location": "White Plains Public Library, 100 Martine Avenue, White Plains, NY 10601",
+      "summary": "Join us to learn the basics of knitting.",
+      "url": "https://calendar.whiteplainslibrary.org/event/18332608",
       "ctaLabel": "Open library page",
       "source": "White Plains Public Library"
     },
@@ -471,7 +495,7 @@
       "category": "Learning",
       "date": "2027-01-26",
       "dateLabel": "January 26, 2027",
-      "time": "6:00 PM – 7:45 PM",
+      "time": "6:30 PM – 8:00 PM",
       "location": "White Plains Public Library, Auditorium, 100 Martine Avenue, White Plains, NY 10601",
       "summary": "All viewpoints are welcome in this respectful, inclusive space designed to foster dialogue, reflection, and understanding.",
       "url": "https://calendar.whiteplainslibrary.org/event/17499625",
