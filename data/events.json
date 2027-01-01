@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "Auto-updated from the WPCNA / White Plains city calendar feed.",
   "events": [
-    {
-      "title": "New Year's Eve Family Spectacular",
-      "category": "Family",
-      "date": "2026-12-31",
-      "dateLabel": "December 31, 2026",
-      "time": "10:30 PM",
-      "location": "Main St. and Court St., White Plains, NY",
-      "summary": "New Year's Eve Family Spectacular is listed on the official White Plains city calendar.",
-      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4577&month=12&year=2026&day=31&calType=0",
-      "ctaLabel": "Open city page",
-      "source": "City of White Plains",
-      "summary_es": "New Year's Eve Family Spectacular aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
-    },
     {
       "title": "New Year's Day - City Offices Closed",
       "category": "Community",
@@ -260,7 +247,7 @@
       "source": "White Plains High School Athletics"
     },
     {
-      "title": "A Century of Homes:",
+      "title": "Century Homes:",
       "category": "Civic",
       "date": "2027-01-14",
       "dateLabel": "January 14, 2027",
@@ -1179,6 +1166,18 @@
       "summary_es": "CDBG - Annual Action Plan 2027-2028 - Public Hearing 2 aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     },
     {
+      "title": "Girls Varsity Softball vs. Harrison",
+      "category": "Sports",
+      "date": "2027-04-12",
+      "dateLabel": "April 12, 2027",
+      "time": "5:00 PM",
+      "location": "White Plains High School, White Plains, NY",
+      "summary": "Girls Varsity Softball hosts Harrison at White Plains High School.",
+      "url": "/sports/softball/",
+      "ctaLabel": "See the full schedule",
+      "source": "White Plains High School Athletics"
+    },
+    {
       "title": "Cello and Piano Performance: Rhea-Scherer Duo",
       "category": "Learning",
       "date": "2027-04-18",
@@ -1242,6 +1241,18 @@
       "source": "White Plains High School Athletics"
     },
     {
+      "title": "Girls Varsity Softball at Harrison",
+      "category": "Sports",
+      "date": "2027-04-21",
+      "dateLabel": "April 21, 2027",
+      "time": "4:30 PM",
+      "location": "Varsity Softball Field",
+      "summary": "Girls Varsity Softball travels to face Harrison at Varsity Softball Field.",
+      "url": "/sports/softball/",
+      "ctaLabel": "See the full schedule",
+      "source": "White Plains High School Athletics"
+    },
+    {
       "title": "Zoning Board of Appeals",
       "category": "Civic",
       "date": "2027-05-05",
@@ -1292,6 +1303,58 @@
       "ctaLabel": "Open city page",
       "source": "City of White Plains",
       "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Zoning Board of Appeals",
+      "category": "Civic",
+      "date": "2027-06-02",
+      "dateLabel": "June 2, 2027",
+      "time": "7:00 PM – 9:00 PM",
+      "location": "White Plains, White Plains, NY",
+      "summary": "Zoning Board of Appeals is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4735&month=6&year=2027&day=2&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Zoning Board of Appeals aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Transportation Commission Meeting",
+      "category": "Civic",
+      "date": "2027-06-15",
+      "dateLabel": "June 15, 2027",
+      "time": "9:15 AM – 10:15 AM",
+      "location": "City Hall Common Council Chambers, White Plains, NY",
+      "summary": "Transportation Commission Meeting is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3669&month=6&year=2027&day=15&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Transportation Commission Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Planning Board Meeting",
+      "category": "Civic",
+      "date": "2027-06-15",
+      "dateLabel": "June 15, 2027",
+      "time": "7:00 PM",
+      "location": "White Plains, White Plains, NY",
+      "summary": "Planning Board Meeting is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4366&month=6&year=2027&day=15&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Planning Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
+    },
+    {
+      "title": "Conservation Board Meeting",
+      "category": "Civic",
+      "date": "2027-06-21",
+      "dateLabel": "June 21, 2027",
+      "time": "7:30 PM",
+      "location": "White Plains, White Plains, NY",
+      "summary": "Conservation Board Meeting is listed on the official White Plains city calendar.",
+      "url": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4154&month=6&year=2027&day=21&calType=0",
+      "ctaLabel": "Open city page",
+      "source": "City of White Plains",
+      "summary_es": "Conservation Board Meeting aparece en el calendario oficial de la ciudad de White Plains. Está programado en White Plains, NY. Consulte la página oficial de la ciudad para agendas, actualizaciones y cambios de ubicación."
     }
   ]
 }
